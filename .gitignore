@@ -14,6 +14,8 @@ coverage/
 # Runtime/log artifacts
 logs/
 *.log
+*.out
+*.err
 
 # Binaries and executables
 *.exe
@@ -25,6 +27,6 @@ logs/
 .DS_Store
 Thumbs.db
 .idea/
+.vscode/
 *.swp
 *.swo
-
