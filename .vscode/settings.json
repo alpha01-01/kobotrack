@@ -1,0 +1,13 @@
+{
+  "mcp.servers": {
+    "kobotrack-db": {
+      "command": "c:\\Final\\tools\\mcp-database-agent\\agent.exe",
+      "description": "KoboTC MCP database agent",
+      "env": {
+        "DB_SERVER": "localhost\\AB3EXPRESS",
+        "DB_DATABASE": "KoboTC",
+        "DB_TRUSTED_CONNECTION": "true"
+      }
+    }
+  }
+}

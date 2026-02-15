@@ -1,0 +1,30 @@
+# Secrets and local env
+.env
+.env.*
+!.env.example
+
+# Dependency and build outputs
+node_modules/
+**/node_modules/
+build/
+dist/
+out/
+coverage/
+
+# Runtime/log artifacts
+logs/
+*.log
+
+# Binaries and executables
+*.exe
+*.dll
+*.so
+*.dylib
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+*.swp
+*.swo
+
